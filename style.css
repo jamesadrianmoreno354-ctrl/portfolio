@@ -209,3 +209,65 @@ footer a {
   background: #ffffff;
   transform: translateX(5px);
 }
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.skill-category h4 {
+  font-size: 1.2rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  margin-top: 0;
+}
+
+.awards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.award-item {
+  background: #1f1f1f;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #00adb5;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.award-item:hover {
+  transform: translateX(8px);
+  background: #2a2a2a;
+}
+
+.award-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.award-header h4 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.year-badge {
+  background: #00adb5;
+  color: #0f0f0f;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.award-description {
+  color: #b0b0b0;
+  font-size: 0.95rem;
+  margin: 0;
+}
